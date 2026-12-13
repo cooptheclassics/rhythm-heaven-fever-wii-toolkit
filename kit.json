@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "rhythm-heaven-fever-wii-toolkit",
+  "name": "Rhythm Heaven Fever Co-op Kit",
+  "system": "Wii",
+  "edition": "USA v1.0",
+  "mode": "2-8 players play rhythm games together",
+  "requirements": "Rhythm Heaven Fever USA v1.0 ROM, Wii emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/rhythm-heaven-fever-wii-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
